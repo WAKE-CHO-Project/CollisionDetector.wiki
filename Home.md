@@ -21,7 +21,7 @@
 
 # 超音波センサ
 
-* リアルタイム性を重視するため, [ArduinOS](http://webviewer.php.xdomain.jp/ConMAS/content=.%2FMaster%2FContents%2FArduino%2FArduinOS%2FArduinOS)を用いる.
+* リアルタイム性を重視するため, [ArduinOS](http://webviewer.php.xdomain.jp/ConMAS/?content=.%2FMaster%2FContents%2FArduino%2FArduinOS%2FArduinOS)を用いる.
 * センサ前に障害物があるとき, 指定した閾値以下で衝突前検出と判断.
 * 検出時, ブザーが鳴る. LEDが光る. 何らかのシリアルを放出する.
 
